@@ -1,6 +1,14 @@
 # Hi, I’m Mahdere
 
-I’m interested in Python libraries, especially the places where a type hint can save someone a debugging session. My current focus is spreadsheet data and time conversions.
+I’m interested in Python, TypeScript and the little details that make tools easier to use. I like examples that show what went wrong and a test that catches it the next time.
+
+## Selected pull requests
+
+- [Python typeshed · Excel time conversions](https://github.com/python/typeshed/pull/17279) — Catch a number passed where openpyxl expects a duration. Checked with mypy, Pyright and 384 comparisons against the library.
+- [Umless · Filler words in video edits](https://github.com/thoufeekx/umless/pull/26) — Keep “um” while cutting “uh”, or choose a custom list. Tested with a real recording and an exported video.
+- [LLMProgram · Python and TypeScript templates](https://github.com/goodput-dev/llmprogram-ts/pull/27) — Check that four Python examples produce the same prompt in TypeScript before a model is called.
+
+OpenAI Codex implemented, tested and submitted these patches on my behalf. Each link includes the changes, test results and current review status.
 
 ## Why 30 hours can look like 6 a.m.
 
