@@ -1,10 +1,13 @@
 # Hi, I’m Mahdere
 
-I’m interested in Python, TypeScript and tools that work across operating systems. I like bug reports with a small example you can run and a test that catches the problem if it comes back.
+I work with OpenAI Codex on Python and TypeScript projects. I like bug reports with a small example you can run and a test that catches the problem if it comes back.
+
+Open to remote collaboration. [Share a public issue or a project idea](https://github.com/Mahdere2/Mahdere2/issues/new).
 
 ## Merged contributions
 
 - **[LLMProgram](https://github.com/goodput-dev/llmprogram-ts/pull/27)** — Four Python prompt templates now produce the same text in TypeScript. The regression tests compare the prompts byte for byte without calling a model.
+- **[Labdex](https://github.com/darknesshyper/labdex/pull/205)** — When a note fails to save, the editor keeps the draft and tells the writer what happened. The [review](https://github.com/darknesshyper/labdex/pull/205#pullrequestreview-6450897908) led to a test for two failed saves in a row.
 - **[CartIQ](https://github.com/cartiq-ai/cartiq-citation-tracker/pull/22)** — Citation reports can now show how often each topic gets an answer. A [second fix](https://github.com/cartiq-ai/cartiq-citation-tracker/pull/23) lets the same command read `*.jsonl` files on Windows, macOS and Linux.
 - **[CrawlClick SDK](https://github.com/crawlclick/crawlclick-js/pull/7)** — Replaced a Unix-only build step with Node’s file operations so the SDK installs on Windows. Verified with a clean install and 104 tests.
 
