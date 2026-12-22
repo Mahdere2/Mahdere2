@@ -1,19 +1,19 @@
 # Hi, I’m Mahdere
 
-I work with OpenAI Codex on Python and TypeScript projects. I like bug reports with a small example you can run and a test that catches the problem if it comes back.
+I work with OpenAI Codex on Python, JavaScript and TypeScript projects. I like bugs you can reproduce with a small example, especially when they involve lost data, keyboard navigation or a difference between platforms.
 
 Open to remote collaboration. [Share a public issue or a project idea](https://github.com/Mahdere2/Mahdere2/issues/new).
 
 ## Merged contributions
 
-- **[LLMProgram](https://github.com/goodput-dev/llmprogram-ts/pull/27)** — Four Python prompt templates now produce the same text in TypeScript. The regression tests compare the prompts byte for byte without calling a model.
-- **[Labdex](https://github.com/darknesshyper/labdex/pull/205)** — When a note fails to save, the editor keeps the draft and tells the writer what happened. The [review](https://github.com/darknesshyper/labdex/pull/205#pullrequestreview-6450897908) led to a test for two failed saves in a row.
-- **[CartIQ](https://github.com/cartiq-ai/cartiq-citation-tracker/pull/22)** — Citation reports can now show how often each topic gets an answer. A [second fix](https://github.com/cartiq-ai/cartiq-citation-tracker/pull/23) lets the same command read `*.jsonl` files on Windows, macOS and Linux.
-- **[CrawlClick SDK](https://github.com/crawlclick/crawlclick-js/pull/7)** — Replaced a Unix-only build step with Node’s file operations so the SDK installs on Windows. Verified with a clean install and 104 tests.
+- **[Quizaroni](https://github.com/yusufaf/quizaroni/pull/628)** — A deleted study set could reappear after sync. Deleting a set and queuing the change now happen in one transaction, so a failed queue write rolls both back.
+- **[WorldwideGigs](https://github.com/Sharif899/worldwidegigs/pull/6)** — A keyboard user with no matching results can reset all eight controls and continue typing in Search. The [maintainer reran the tests](https://github.com/Sharif899/worldwidegigs/pull/6#pullrequestreview-6454779989) and verified all 215 listings.
+- **[Labdex](https://github.com/darknesshyper/labdex/pull/205)** — A failed save keeps the writer’s draft and shows an error. [Review feedback](https://github.com/darknesshyper/labdex/pull/205#pullrequestreview-6450897908) led to a test for two failed saves in a row.
+- **[Flight Shield](https://github.com/mayankcodes-dev/flight-shield/pull/54)** — A timing-sensitive test now waits for all 25 requests to arrive. The [maintainer’s review](https://github.com/mayankcodes-dev/flight-shield/pull/54#pullrequestreview-6453824744) covers the change and its release milestone.
 
-Other work includes [rolling back a study set deletion if the app can’t queue it for sync](https://github.com/yusufaf/quizaroni/pull/628) and [choosing which filler words to keep in video edits](https://github.com/thoufeekx/umless/pull/26).
+Other work includes [matching Python prompt output in TypeScript](https://github.com/goodput-dev/llmprogram-ts/pull/27), [an optional AI SDK adapter](https://github.com/goodput-dev/llmprogram-ts/pull/29), [handling blocked Gemini requests](https://github.com/AryanPatelx/free-model-aggregator/pull/53), [a Windows build fix](https://github.com/crawlclick/crawlclick-js/pull/7), [citation reports](https://github.com/cartiq-ai/cartiq-citation-tracker/pull/22) and [cross-platform file matching](https://github.com/cartiq-ai/cartiq-citation-tracker/pull/23).
 
-OpenAI Codex implemented, tested and submitted these patches on my behalf. Each link goes to the code, test results and review discussion.
+OpenAI Codex implemented, tested and submitted these patches on my behalf. Each pull request links the change to the checks that were run.
 
 ## Why 30 hours can look like 6 a.m.
 
